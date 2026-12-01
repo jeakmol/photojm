@@ -6,7 +6,7 @@ ps>  	cd photojm
  	hugo server    (arret avec ctrl + c)
 
 ps> 	git add .
-	git commit -m "album Royan"
+	git commit -m "album Tremblade"
     	git branch -M main
 
 	git remote add origin https://github.com/jeakmol/photojm.git
