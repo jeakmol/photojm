@@ -1,6 +1,6 @@
 ---
 title: 'Ironwoman'
-weight: 2390
+weight: 2388
 date: 2026-10-11
 description: 'Ironman de Molières, octobre 2026.'
 resources:
